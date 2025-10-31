@@ -16,6 +16,6 @@ app.use('/tasks', taskroutes);
 app.use('/insights', insightroutes);
 
 app.listen(PORT, () => {
-    console.log(`\n Server running on http://localhost:${PORT}`);
+    console.log(`\n Server running on http://localhost:5000`);
     console.log(`Connect frontend to this port.\n`);
 });

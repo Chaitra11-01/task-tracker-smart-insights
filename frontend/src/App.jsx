@@ -1,5 +1,3 @@
-// frontend/src/App.jsx
-
 import React, { useState } from 'react';
 import TaskForm from './components/taskform';
 import TaskList from './components/tasklist';
